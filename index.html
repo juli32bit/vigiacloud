@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VigiaCloud · Gestão de achados de segurança em nuvem</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 7v8c0 7.5 5.1 13.3 12 15 6.9-1.7 12-7.5 12-15V7z' fill='%232563eb'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app"></div>
+<template id="t-login">
+  <div class="login">
+    <form class="login-card" id="f-login" autocomplete="off">
+      <div class="brand big"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 7v8c0 7.5 5.1 13.3 12 15 6.9-1.7 12-7.5 12-15V7z" fill="currentColor"/><path d="m11 16 3.5 3.5L21.5 12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>VigiaCloud</div>
+      <p class="muted">Achados de segurança da sua nuvem, do relatório à correção.</p>
+      <label>Perfil de acesso
+        <select name="perfil" id="perfil"></select>
+      </label>
+      <label>E-mail<input name="email" type="email" required></label>
+      <label>Senha<input name="senha" type="password" required minlength="8" value="demonstracao"></label>
+      <label>Código do autenticador (6 dígitos)<input name="totp" inputmode="numeric" pattern="[0-9]{6}" required value="000000"></label>
+      <button class="btn primary" type="submit">Entrar</button>
+      <p class="hint">Versão MVP de demonstração. Os dados ficam neste navegador e as empresas cadastradas são fictícias.</p>
+    </form>
+  </div>
+</template>
+<script src="app.js"></script>
+</body>
+</html>
